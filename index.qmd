@@ -1,0 +1,13 @@
+---
+title: "Miscellaneous"
+---
+
+This website hosts miscellaneous information from the \
+[Institute of Clinical Biometrics](https://data-science.meduniwien.ac.at/institute/klinische-biometrie),\
+[Center for Medical Data Science](https://data-science.meduniwien.ac.at),\
+[Medical University of Vienna](https://www.meduniwien.ac.at),\
+to accompany their website.
+
+[*JOB: PostDoc Researcher*](assets/2025_MedUniVienna_PostDoc_Researcher.pdf)
+
+We have an exciting opening for a PostDoc researcher position jointly at our Institute and the Institute of Outcomes Research. Please see details in the linked description. (Posted 2025-12-05)
